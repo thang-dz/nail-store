@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2e2",
+                    "background": "#fbf9f8",
+                    "primary": "#795465",
+                    "inverse-surface": "#303030",
+                    "on-primary-container": "#765162",
+                    "on-secondary-container": "#745c00",
+                    "inverse-on-surface": "#f2f0f0",
+                    "secondary-fixed": "#ffe088",
+                    "on-tertiary-fixed": "#0e2007",
+                    "inverse-primary": "#e9bacd",
+                    "on-tertiary-container": "#4d6142",
+                    "secondary-container": "#fed65b",
+                    "primary-fixed-dim": "#e9bacd",
+                    "on-surface-variant": "#4f4448",
+                    "surface-container": "#efeded",
+                    "primary-fixed": "#ffd8e7",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#394c2f",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dbd9d9",
+                    "tertiary-fixed": "#d2eac2",
+                    "outline-variant": "#d2c3c7",
+                    "surface-container-high": "#eae8e7",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#c5dcb5",
+                    "surface-container-low": "#f5f3f3",
+                    "on-surface": "#1b1c1c",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary": "#ffffff",
+                    "outline": "#817478",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#795465",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-container": "#f8c8dc",
+                    "surface": "#fbf9f8",
+                    "tertiary-fixed-dim": "#b7cda7",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-primary-fixed": "#2e1221",
+                    "secondary": "#735c00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-bright": "#fbf9f8",
+                    "on-primary-fixed-variant": "#5f3c4d",
+                    "on-background": "#1b1c1c",
+                    "tertiary": "#506445",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "stack-lg": "32px",
+                    "section-gap-mobile": "64px",
+                    "section-gap-desktop": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-xl-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f8;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-shadow {
+            box-shadow: 0 10px 40px 0 rgba(121, 84, 101, 0.05);
+        }
+        .service-card-hover {
+            transition: all 0.3s ease-in-out;
+        }
+        .service-card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 50px 0 rgba(121, 84, 101, 0.08);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<h1 class="font-headline-md text-headline-md font-semibold tracking-tight text-primary">L'Éclat Nail Spa</h1>
+</div>
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Trang chủ</a>
+<a class="text-primary font-bold font-label-sm text-label-sm" href="#">Dịch vụ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Đặt lịch</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Liên hệ</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-label-sm text-label-sm hover:scale-105 transition-transform duration-300 luxury-shadow">
+                Đặt lịch ngay
+            </button>
+</div>
+</header>
+<main class="pt-32 pb-section-gap-mobile md:pb-section-gap-desktop">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-gutter max-w-container-max mx-auto text-center mb-section-gap-mobile">
+<h2 class="font-headline-xl text-headline-xl text-primary mb-stack-md">Danh Mục Dịch Vụ</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Khám phá trải nghiệm chăm sóc móng chuyên nghiệp với những liệu trình được thiết kế riêng để tôn vinh vẻ đẹp của bạn.</p>
+</section>
+<!-- Category Tabs (Bento Style Preview) -->
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto mb-stack-lg flex flex-wrap gap-stack-sm justify-center">
+<span class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-sm text-label-sm cursor-pointer luxury-shadow">Tất cả</span>
+<span class="bg-surface-container text-on-surface-variant px-6 py-2 rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-primary-container/50 transition-colors">Manicure</span>
+<span class="bg-surface-container text-on-surface-variant px-6 py-2 rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-primary-container/50 transition-colors">Pedicure</span>
+<span class="bg-surface-container text-on-surface-variant px-6 py-2 rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-primary-container/50 transition-colors">Sơn Gel &amp; Nghệ thuật</span>
+<span class="bg-surface-container text-on-surface-variant px-6 py-2 rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-primary-container/50 transition-colors">Nối móng</span>
+</div>
+<!-- Services Grid -->
+<div class="px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<!-- Category: Manicure -->
+<div class="mb-section-gap-mobile">
+<div class="flex items-center gap-4 mb-stack-lg">
+<h3 class="font-headline-lg text-headline-lg text-primary">Chăm sóc móng tay (Manicure)</h3>
+<div class="h-px flex-1 bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Service Card 1 -->
+<div class="bg-white rounded-[20px] overflow-hidden luxury-shadow service-card-hover border border-surface-container-low flex flex-col">
+<div class="h-56 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A close-up photograph of a professional manicure session in a bright, luxury spa setting. Soft, warm lighting illuminates well-groomed hands resting on a white marble surface. The atmosphere is serene and high-end, featuring a palette of soft pinks, cream whites, and muted gold accents typical of a premium nail boutique. High-resolution editorial style focusing on meticulous craftsmanship and relaxation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1uzmylPYIjU0z4UZtYVUxopk07c0TMPDT0fS1-sfQr3crUDeA83l7_InIDzRvsVFEKzhQFaDdeAQBFMcQrGhyZCUbUp2G7dzpWHYA93PycqWOkn58SsX7AOL_YFCdeFCBuzPrR7x4a9230Tpl-3SlaBqcaurdfPAsMMPYKKZdIG98TMNQUty4_LJyPEeEeYWVcorlvVMsY0cZWnMnN_3RBBeWuGXq_3Vf4ei6ARNI2rYNfQQyxtzsLfZOBfhPYUyeU1up1l8qZfUq"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-primary text-xl font-semibold">Manicure Cơ Bản</h4>
+<span class="font-headline-md text-secondary text-lg">150.000đ</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Cắt tỉa da, tạo dáng móng và dưỡng móng chuyên sâu với tinh dầu organic.</p>
+<div class="mt-auto pt-stack-md flex justify-between items-center border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant/70 italic">45 phút</span>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-xl font-label-sm text-label-sm transition-all hover:bg-on-primary-container">Chọn</button>
+</div>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-white rounded-[20px] overflow-hidden luxury-shadow service-card-hover border border-surface-container-low flex flex-col">
+<div class="h-56 w-full relative">
+<img class="w-full h-full object-cover" data-alt="An elegant hand-care treatment scene with botanical extracts and essential oils. A minimalist spa interior with soft focus on rose petals and a glass bowl of clear water. The lighting is diffused and ethereal, emphasizing a sense of luxury and pure relaxation. The color scheme is dominated by cream, blush pink, and delicate gold details, reflecting a high-end beauty salon aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkei8jnvgiv95kCrl4ljCaXRaganDPD_XEmTmqey_ZiCSu5REnt-qnMrqal9Rp0_YkUSp1vDh8Bzx7Egt7h5RFxR2YkOwIGBn33ZMmqua-77gt00E8L1r5bZJe5xopYcfVN7BEZ46zTumOhu0dLSgvAEtdvGwwTt3Ud9671iAaH9UJ-8en_4pcSnMOLTmrjpee_BMAI7yNDm3LHwnSBWfgBh8B79z1kZVtgRQAswurNaEaky9kxKbxwOON3D2G1Iw55Zq6LIVG-eUx"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-primary text-xl font-semibold">Manicure Spa Thảo Mộc</h4>
+<span class="font-headline-md text-secondary text-lg">250.000đ</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Liệu trình bao gồm tẩy tế bào chết muối biển, ngâm thảo mộc và massage tay thư giãn.</p>
+<div class="mt-auto pt-stack-md flex justify-between items-center border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant/70 italic">60 phút</span>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-xl font-label-sm text-label-sm transition-all hover:bg-on-primary-container">Chọn</button>
+</div>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-white rounded-[20px] overflow-hidden luxury-shadow service-card-hover border border-surface-container-low flex flex-col">
+<div class="h-56 w-full relative">
+<img class="w-full h-full object-cover" data-alt="Premium paraffin wax hand treatment in a clean, minimalist beauty studio. Soft ambient lighting creates a peaceful atmosphere. Gentle hands are being treated with warm wax, suggesting a deeply moisturizing and luxurious experience. The visual style is modern and clean, utilizing a palette of off-white and warm terracotta pinks to convey a sense of professional care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAHtvL7y4E314hp0mHiVKXWEYmeXPuKTWquATb2iIlKvjF-nkD7JBVanLMHmPdJUtZoML8WppxNLEi1xKAV_RelJTWojpuwtaYltkIeWJSomzZMfrISDlN6CRYraNLICfPQ-WQYpvT6ffF6BjkneN73PNIQQ9IcP_-fRpf1JJXieUZ3Lh1dPQZg7UJrSJHaL6NZcFRmgT_M1hfys2TxCEx69nqvc-URKpHcJvNZdRAKCQev_b9W5namyYKU7rzfpR-SH76DEI9qxEs"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-1">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-primary text-xl font-semibold">Manicure Paraffin</h4>
+<span class="font-headline-md text-secondary text-lg">350.000đ</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Dưỡng ẩm sâu với sáp Paraffin ấm, giúp da tay mềm mịn và trẻ hóa tức thì.</p>
+<div class="mt-auto pt-stack-md flex justify-between items-center border-t border-surface-container">
+<span class="font-label-sm text-label-sm text-on-surface-variant/70 italic">75 phút</span>
+<button class="bg-primary text-on-primary px-5 py-2 rounded-xl font-label-sm text-label-sm transition-all hover:bg-on-primary-container">Chọn</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Pedicure & Special Services (Asymmetric Layout) -->
+<div class="mb-section-gap-mobile grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<div class="lg:col-span-4 flex flex-col gap-stack-lg">
+<div class="sticky top-24">
+<h3 class="font-headline-lg text-headline-lg text-primary mb-stack-md">Chăm sóc móng chân (Pedicure)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Hãy để đôi chân của bạn được nâng niu sau một ngày dài mệt mỏi với các liệu trình chuyên sâu.</p>
+<img class="rounded-3xl w-full luxury-shadow" data-alt="Close up of a luxury pedicure station in a high-end spa. White ceramic basin with warm water and floating flower petals. The setting is bright and airy with minimalist wooden furniture and soft pastel pink accents. The lighting is natural and flattering, evoking a feeling of absolute calm and premium pampering for beauty services." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQBwtrevMIZLbzmB8lgdBtXpqQBlhC6KdGUCAVtOeIP5mRmvGHWSKGrPXycOUrObv187aI8JxbZexr12FguVMoXmBY6JBF9ojV7FTiVoNuCMpnSxOqAAfRVs_uayT4Qsqr_sp-KrhwFrBjeq2Fca9si9MLfQQL9ELjFrSvj461sk6J7s25rN5r_PnVqzas1-d_odePP5iSe7NHQHwIyH3QQiFJ-44tYv8lH-la7ZM4Y2NIjlhIKOE5ypte4Og1IWH2ftUa1cZjSKK4"/>
+</div>
+</div>
+<div class="lg:col-span-8 flex flex-col gap-gutter">
+<!-- Service Row 1 -->
+<div class="bg-white p-6 rounded-2xl luxury-shadow flex flex-col md:flex-row justify-between items-center gap-stack-md border border-surface-container-low hover:scale-[1.01] transition-transform">
+<div class="flex-1">
+<h4 class="font-headline-md text-primary text-xl font-semibold mb-1">Pedicure Cơ Bản</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Ngâm chân, chà gót, cắt tỉa da và tạo dáng móng.</p>
+</div>
+<div class="flex items-center gap-stack-lg">
+<span class="font-headline-md text-secondary text-lg">180.000đ</span>
+<button class="bg-white border border-secondary text-secondary px-6 py-2 rounded-xl font-label-sm text-label-sm hover:bg-secondary hover:text-white transition-all">Chọn</button>
+</div>
+</div>
+<!-- Service Row 2 -->
+<div class="bg-white p-6 rounded-2xl luxury-shadow flex flex-col md:flex-row justify-between items-center gap-stack-md border border-surface-container-low hover:scale-[1.01] transition-transform">
+<div class="flex-1">
+<h4 class="font-headline-md text-primary text-xl font-semibold mb-1">Pedicure Spa Muối Biển</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Tẩy tế bào chết, massage bắp chân và ủ dưỡng chất phục hồi.</p>
+</div>
+<div class="flex items-center gap-stack-lg">
+<span class="font-headline-md text-secondary text-lg">280.000đ</span>
+<button class="bg-white border border-secondary text-secondary px-6 py-2 rounded-xl font-label-sm text-label-sm hover:bg-secondary hover:text-white transition-all">Chọn</button>
+</div>
+</div>
+<!-- Service Row 3 -->
+<div class="bg-white p-6 rounded-2xl luxury-shadow flex flex-col md:flex-row justify-between items-center gap-stack-md border border-surface-container-low hover:scale-[1.01] transition-transform">
+<div class="flex-1">
+<h4 class="font-headline-md text-primary text-xl font-semibold mb-1">Gói Chăm Sóc Toàn Diện (Combo)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Kết hợp Manicure &amp; Pedicure Spa cùng liệu trình massage đầu cổ vai gáy.</p>
+</div>
+<div class="flex items-center gap-stack-lg">
+<span class="font-headline-md text-secondary text-lg">550.000đ</span>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl font-label-sm text-label-sm transition-all hover:bg-on-primary-container">Chọn</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Gel & Art (Modern Glass Grid) -->
+<div class="mb-section-gap-mobile">
+<div class="flex items-center gap-4 mb-stack-lg">
+<h3 class="font-headline-lg text-headline-lg text-primary">Sơn Gel &amp; Nghệ thuật</h3>
+<div class="h-px flex-1 bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Art Card 1 -->
+<div class="relative group rounded-3xl overflow-hidden aspect-[16/9] luxury-shadow">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close up view of intricate nail art with minimalist aesthetic. The nails feature delicate gold leaf patterns on a soft pastel pink base. The hands are posed elegantly against a textured silk background. The lighting is soft and focused, showcasing the fine detail of the artwork. The overall mood is sophisticated and artistic, embodying luxury nail design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV3QjGxEDvLTHD8zYl62Tt2y84FEWHfYCqS56uViCnPjYagkmGClwVtPTgwUN_inINB_h79RWunaDsvKTMUXnZyvayo0qlPH9ofNTTxFU8hTBrOuk6I3f8ieijKAUpbuBJHkwri5s9MmX2TMeFQKNsXpA3Lvzq3ZCsGIHRffgXuf7n1Q3MiYsaZ-r1vAYX4aCzUCibYB5o_np7XyqWytFxcp74AZm-GlmRT0HuboVDjnFXtVe1-nPE3TkBPnn6lH5u-PGJNridp9b5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-stack-lg">
+<h4 class="text-white font-headline-md text-2xl mb-1">Sơn Gel Cao Cấp</h4>
+<p class="text-white/80 font-body-md mb-stack-md">Bền màu trên 3 tuần, bảo vệ móng tự nhiên.</p>
+<div class="flex justify-between items-center">
+<span class="text-white font-headline-md">120.000đ</span>
+<button class="bg-white text-primary px-6 py-2 rounded-xl font-label-sm">Chọn</button>
+</div>
+</div>
+</div>
+<!-- Art Card 2 -->
+<div class="relative group rounded-3xl overflow-hidden aspect-[16/9] luxury-shadow">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An artist's palette of nail colors and brushes in a clean studio. Artistic focus on the precision of hand-painted nail designs. The lighting is bright studio light, highlighting the vibrant yet elegant colors like rose gold, cream, and dusty rose. A modern and chic atmosphere that highlights the 'art' in nail art. High-fashion photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsZEyVZtBxcyw3yAkEZfEVnaHd8CHfuLGESUd_QN_36hChGiA6Oi6JR_rDHwKvRr8rHGQi37eVFgPlwhmos-gsuy0SfsEie2ArEzjyU3yOd57miHYTnKOeqfGgZFsmCCx0DTRETmXP2zAvkjuXoJyZKewjg18AIfg2yv3TRZU_wKoKHHcvaUChoDGPlM9d_aFxVVGkq7w5mVfVdrSp_5VELHwSJF5C6CX6Q6Asqdw4BTN7IJZSy573F4m8M_ObRo49v--kjjdACVZZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-stack-lg">
+<h4 class="text-white font-headline-md text-2xl mb-1">Nghệ Thuật Vẽ Móng (Custom)</h4>
+<p class="text-white/80 font-body-md mb-stack-md">Thiết kế riêng theo phong cách cá nhân và yêu cầu.</p>
+<div class="flex justify-between items-center">
+<span class="text-white font-headline-md">Từ 50.000đ/móng</span>
+<button class="bg-white text-primary px-6 py-2 rounded-xl font-label-sm">Chọn</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Price List Table (Classic Aesthetics) -->
+<div class="bg-white p-stack-lg md:p-12 rounded-[32px] luxury-shadow border border-surface-container-low max-w-4xl mx-auto">
+<div class="text-center mb-stack-lg">
+<span class="text-secondary uppercase tracking-[0.2em] font-label-sm text-xs mb-2 block">Dịch vụ bổ sung</span>
+<h3 class="font-headline-lg text-primary">Nối móng &amp; Chỉnh sửa</h3>
+</div>
+<div class="space-y-6">
+<div class="flex justify-between items-baseline">
+<span class="font-body-lg text-on-surface font-medium">Nối móng đắp Gel</span>
+<div class="flex-1 mx-4 border-b border-dotted border-secondary/40 h-1"></div>
+<span class="font-headline-md text-secondary text-lg">450.000đ</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-body-lg text-on-surface font-medium">Nối móng đắp Bột (Acrylic)</span>
+<div class="flex-1 mx-4 border-b border-dotted border-secondary/40 h-1"></div>
+<span class="font-headline-md text-secondary text-lg">400.000đ</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-body-lg text-on-surface font-medium">Tháo móng nối / Phá sơn Gel</span>
+<div class="flex-1 mx-4 border-b border-dotted border-secondary/40 h-1"></div>
+<span class="font-headline-md text-secondary text-lg">50.000đ</span>
+</div>
+<div class="flex justify-between items-baseline">
+<span class="font-body-lg text-on-surface font-medium">Dặm móng (Refill)</span>
+<div class="flex-1 mx-4 border-b border-dotted border-secondary/40 h-1"></div>
+<span class="font-headline-md text-secondary text-lg">250.000đ</span>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl font-label-sm text-label-sm hover:scale-105 transition-transform luxury-shadow">Đặt Lịch Tư Vấn</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface shadow-[0_-4px_20px_0_rgba(121,84,101,0.06)] py-2 flex justify-around items-center px-4 rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-[10px]">Trang chủ</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-1">
+<span class="material-symbols-outlined" data-icon="content_cut">content_cut</span>
+<span class="font-label-sm text-[10px]">Dịch vụ</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm text-[10px]">Đặt lịch</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+<span class="font-label-sm text-[10px]">Liên hệ</span>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-low mt-section-gap-desktop py-section-gap-mobile">
+<div class="flex flex-col md:flex-row justify-between items-start gap-stack-lg px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="max-w-xs">
+<h2 class="font-headline-lg text-primary mb-4">L'Éclat Nail Spa</h2>
+<p class="font-body-md text-on-surface-variant mb-stack-lg">Nơi vẻ đẹp và sự thư giãn giao hòa trong từng chi tiết nhỏ nhất.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-stack-lg">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-primary font-bold mb-2">Khám Phá</span>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Về chúng tôi</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Quy trình</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Bảng giá</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-primary font-bold mb-2">Hỗ Trợ</span>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Chính sách bảo mật</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Câu hỏi thường gặp</a>
+</div>
+</div>
+</div>
+<div class="mt-section-gap-mobile border-t border-surface-container text-center pt-8">
+<p class="font-body-md text-on-surface-variant opacity-70">© 2024 L'Éclat Nail Spa. Meticulously Crafted.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2e2",
+                    "background": "#fbf9f8",
+                    "primary": "#795465",
+                    "inverse-surface": "#303030",
+                    "on-primary-container": "#765162",
+                    "on-secondary-container": "#745c00",
+                    "inverse-on-surface": "#f2f0f0",
+                    "secondary-fixed": "#ffe088",
+                    "on-tertiary-fixed": "#0e2007",
+                    "inverse-primary": "#e9bacd",
+                    "on-tertiary-container": "#4d6142",
+                    "secondary-container": "#fed65b",
+                    "primary-fixed-dim": "#e9bacd",
+                    "on-surface-variant": "#4f4448",
+                    "surface-container": "#efeded",
+                    "primary-fixed": "#ffd8e7",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#394c2f",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dbd9d9",
+                    "tertiary-fixed": "#d2eac2",
+                    "outline-variant": "#d2c3c7",
+                    "surface-container-high": "#eae8e7",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#c5dcb5",
+                    "surface-container-low": "#f5f3f3",
+                    "on-surface": "#1b1c1c",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary": "#ffffff",
+                    "outline": "#817478",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#795465",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-container": "#f8c8dc",
+                    "surface": "#fbf9f8",
+                    "tertiary-fixed-dim": "#b7cda7",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-primary-fixed": "#2e1221",
+                    "secondary": "#735c00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-bright": "#fbf9f8",
+                    "on-primary-fixed-variant": "#5f3c4d",
+                    "on-background": "#1b1c1c",
+                    "tertiary": "#506445",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "stack-lg": "32px",
+                    "section-gap-mobile": "64px",
+                    "section-gap-desktop": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-xl-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d2c3c7;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-md fixed top-0 w-full z-50 shadow-sm transition-all duration-300 ease-in-out h-20">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-primary" data-icon="spa">spa</span>
+<span class="font-headline-md text-headline-md font-semibold tracking-tight text-primary">L'Éclat Nail Spa</span>
+</div>
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="text-on-surface-variant hover:scale-105 transition-transform duration-300 hover:text-primary font-label-sm text-label-sm" href="#">Trang chủ</a>
+<a class="text-primary font-bold transition-transform duration-300 font-label-sm text-label-sm" href="#">Dịch vụ</a>
+<a class="text-on-surface-variant hover:scale-105 transition-transform duration-300 hover:text-primary font-label-sm text-label-sm" href="#">Bộ sưu tập</a>
+<a class="text-on-surface-variant hover:scale-105 transition-transform duration-300 hover:text-primary font-label-sm text-label-sm" href="#">Liên hệ</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl hover:scale-105 transition-transform duration-300 font-label-sm text-label-sm shadow-md">Đặt lịch ngay</button>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-section-gap-mobile md:pt-32 md:pb-section-gap-desktop">
+<!-- Gallery Detail Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="flex flex-col md:grid md:grid-cols-12 gap-gutter">
+<!-- Left: High-Quality Image Display -->
+<div class="md:col-span-7 lg:col-span-8">
+<div class="relative group overflow-hidden rounded-[20px] bg-surface-container-low aspect-[4/5] md:aspect-[16/11]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up photograph of luxury nail art featuring delicate hand-painted floral motifs and miniature crystal embellishments on a soft pastel base. The lighting is ethereal and soft, reflecting the premium minimalist spa aesthetic of L'Éclat Nail Spa. The image highlights meticulous craftsmanship with high-key lighting that emphasizes the glossy finish and sophisticated color palette of creams and dusty pinks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQc6kwPh-Wm4ZVC2jI1pxUwYPJiUz66xI1JoOKnH53S6nmX80sZB97iDvxLuS_USWucUCBhV24ty-iZYTX_n0mw1rybjpXayUeJd2eE9iPDqOWisw8exdO7PlUmrQTKJEiAlIQ8JOU24h7cgjWD8axQvSv_-ZkI05aBCNsMW39hJRonYgL3_lWsAQfhlJCcvipRlHpYJWoV3Hhu0Fl3stE_iH8bof-Fn8f0E-eeTU5qNsku-rpBTJzy2_ZMm6Lm8Oz4qx7lLTmzNgL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/10 to-transparent pointer-events-none"></div>
+</div>
+<!-- Thumbnails / Alternative Angles -->
+<div class="mt-gutter flex gap-stack-md overflow-x-auto pb-4 custom-scrollbar">
+<div class="flex-shrink-0 w-24 h-24 rounded-xl overflow-hidden border-2 border-primary cursor-pointer transition-all duration-300">
+<img class="w-full h-full object-cover" data-alt="Detail view of high-end nail art with crystals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxGp74VGqjZ_2c16EPPckfYTqmIiCu53K64aH4KKhlwmCkrYU0_2HfnioMJHVQhFEYVp9C5-iwUYAdm13rzhiNFnoV7a3zgG7yV2BIVuYJf8MwVQ8yfbI2tOurSHxOGyvKKEGrzJvVONrmuA_0XsO3I_UkXpvoYvNTUjt3Qvfg5k_OvvzGPj1oV-D9ACa766hiYYutVY7ypmGFCfZBWLByHfcda6mlxjMZ60sY8ncLdhz5RuY4mPT-06IWmpmrBkWkPFM5o7yR5WGg"/>
+</div>
+<div class="flex-shrink-0 w-24 h-24 rounded-xl overflow-hidden border border-transparent hover:border-outline-variant cursor-pointer transition-all duration-300">
+<img class="w-full h-full object-cover" data-alt="Macro perspective of delicate hand-painted nail designs in a luxury salon setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE9ZHGiy1wppVadVPTvpifwFd-WCizGyIEG07BpYlp0Dh13Emp28tdTEnliJYIv9hqVZFSKxJ55AJrFuu0_JtmvxEt4_HrXyop12PfOEctqWoR3YweMkFmVE5xaaM_1-SuCNYwjFVihqFbD1h4OdCln5cHdZzLsS8VU_0NuL_jdYAdxtvwj7fxX1rxHvGKKpioRRlAzKRO54amSkEJ9z2E2zGvmCeRLjQYgSTQVJEbO567avTAnT-gEMQCKrcebOhasNOPP5ceDn_Y"/>
+</div>
+<div class="flex-shrink-0 w-24 h-24 rounded-xl overflow-hidden border border-transparent hover:border-outline-variant cursor-pointer transition-all duration-300">
+<img class="w-full h-full object-cover" data-alt="Professional hand care and aesthetic nail photography with soft cream lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeZJhIjtWRYzu83sny5okaxJddzr79zf13ABwkbJAhJpLJkCYJfu6P7dAenv-3OhNd2IEad-p2-eYkjaJBvLqouklzejxZIS4caSaQAO3ep-0OL_bAWKGuNIyCoUNy7fg8mXfuF_GnBooheQLEXIrvohJ2o2wfb0gStUhyJ7ZEW1RFlogmVsG5uGKRZEBY-XGPAZn2ZODa2NsCBkYzLUSqlpqhh0ZuflGO63yMbOCRROnybgp8VrSl_vhFcSRaKZEGgOeUCwX1lbKq"/>
+</div>
+</div>
+</div>
+<!-- Right: Content & Action -->
+<div class="md:col-span-5 lg:col-span-4 flex flex-col">
+<nav class="flex items-center gap-2 mb-stack-md text-on-surface-variant font-label-sm text-label-sm">
+<a class="hover:text-primary" href="#">Bộ sưu tập</a>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-semibold">Hoa Hồng Pháp (French Rose)</span>
+</nav>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Hoa Hồng Pháp (French Rose)</h1>
+<div class="flex items-center gap-2 mb-stack-lg">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm">(128 đánh giá)</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mb-stack-lg leading-relaxed">
+                        Mẫu thiết kế độc bản lấy cảm hứng từ những cánh hồng buổi sớm tại Paris. Kết hợp giữa kỹ thuật ombre tinh tế và các họa tiết hoa được vẽ tay tỉ mỉ bởi các nghệ nhân cấp cao.
+                    </p>
+<!-- Technical Details Bento Grid -->
+<div class="grid grid-cols-2 gap-stack-md mb-stack-lg">
+<div class="bg-surface-container-low p-stack-md rounded-xl border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="brush">brush</span>
+<h4 class="font-label-sm text-label-sm font-bold text-on-surface mb-1">Kỹ thuật</h4>
+<p class="text-on-surface-variant text-[13px]">Vẽ tay, Ombre</p>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-xl border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="diamond">diamond</span>
+<h4 class="font-label-sm text-label-sm font-bold text-on-surface mb-1">Phụ kiện</h4>
+<p class="text-on-surface-variant text-[13px]">Đá Swarovski</p>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-xl border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="schedule">schedule</span>
+<h4 class="font-label-sm text-label-sm font-bold text-on-surface mb-1">Thời gian</h4>
+<p class="text-on-surface-variant text-[13px]">90 - 120 phút</p>
+</div>
+<div class="bg-surface-container-low p-stack-md rounded-xl border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="verified">verified</span>
+<h4 class="font-label-sm text-label-sm font-bold text-on-surface mb-1">Độ bền</h4>
+<p class="text-on-surface-variant text-[13px]">3 - 4 tuần</p>
+</div>
+</div>
+<!-- Booking Widget -->
+<div class="mt-auto space-y-stack-md">
+<div class="flex items-center justify-between p-stack-md bg-primary-container/30 rounded-xl">
+<span class="font-label-sm text-label-sm text-on-primary-container">Giá tham khảo</span>
+<span class="font-headline-md text-headline-md text-primary">850.000đ</span>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-headline-md text-headline-md shadow-lg hover:scale-[1.02] transition-transform duration-300">
+                            Yêu cầu mẫu này
+                        </button>
+<button class="w-full border border-secondary text-secondary py-4 rounded-xl font-headline-md text-headline-md hover:bg-secondary/5 transition-colors duration-300">
+                            Tư vấn qua Zalo
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Similar Designs Section -->
+<section class="mt-section-gap-desktop bg-surface-container-lowest py-section-gap-mobile">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<span class="text-secondary font-label-sm text-label-sm tracking-widest uppercase mb-2 block">Gợi ý cho bạn</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Mẫu tương tự</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                        Xem tất cả <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Service Card 1 -->
+<div class="group bg-surface rounded-[20px] overflow-hidden shadow-[0_10px_40px_0_rgba(121,84,101,0.05)] hover:-translate-y-2 transition-all duration-300">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A luxurious minimalist nail design featuring white marble patterns and gold leaf accents. The setting is a bright, high-end beauty salon with soft cream and pastel pink tones, reflecting a professional and serene atmosphere typical of a premium Vietnamese nail spa." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOmSsgZ6Q-pm_MlA42_rMh85N5u2Mp8Tu8PAn7smfrC-s0l63ibUvs4iueyPr0q2wDtQmuku6XlpebY5lmSm-YIiRnSsM5LY58T8DcOo8bZgd39AVjslGvA6oz5PgF72fTv812kxabi6SDP0y9cfM60n6Zfbq2KoQQU5zy7-OLhYsGIO7yaI0Qp5u_AYeSppWFPzoZ3iUrqvzUQUC8cUmglqUUXDPOlNeU_d5ZsC8xdkifXrTZbpNL3eVYUJEJOddrrt56Ma2zi5M6"/>
+</div>
+<div class="p-stack-md">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary text-lg">Cẩm Thạch Trắng</h3>
+<span class="text-primary font-bold">720k</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm line-clamp-2">Kỹ thuật loang màu tự nhiên kết hợp với vàng lá 24k sang trọng.</p>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="group bg-surface rounded-[20px] overflow-hidden shadow-[0_10px_40px_0_rgba(121,84,101,0.05)] hover:-translate-y-2 transition-all duration-300">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up of elegant minimalist nail art with clean lines and geometric gold details on a neutral nude base. The lighting is crisp and modern, emphasizing the precision of the artwork against a soft-focus spa background in warm beige and ivory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2HrjnGd4ZGZdyjnXOgipgAvVyBVjoAgoKsR0jXbD3nS25cL5Z5tRj866kIiItkQPcMUcdpot-n4-73Cyf1njC5rM7XgGhdC7c9Mzxee9jX-f618CMjK7LVurLWJHKc0iLbuN6FFRAri2X-bRQJ6iN9aab0xcNhbf5-FjS9Nf7sNskh17F1KCJdYSABgEWBmiYftvsq1vVIt1_S_9ut3FZhNuVlTclCkuzvRGTEmCFy8p00kzveTQfmbQZose3L7BJdzSl_KxajvpH"/>
+</div>
+<div class="p-stack-md">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary text-lg">Minimalist Gold</h3>
+<span class="text-primary font-bold">650k</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm line-clamp-2">Sự tinh tế đến từ những đường nét tối giản và điểm nhấn kim loại.</p>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="group bg-surface rounded-[20px] overflow-hidden shadow-[0_10px_40px_0_rgba(121,84,101,0.05)] hover:-translate-y-2 transition-all duration-300">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Premium artistic nail design featuring hand-painted floral elements and soft glitter gradients. The image uses high-key, warm lighting to create a luxurious and pampering mood, consistent with the L'Éclat brand's focus on relaxation and luxury craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0AvFpjsA1qSJ3fCFbGM1xrjvTSl24Nok7mPWcNYQCQ10nDSwS3jeXDHUjKmBnt3SmR2lApQ_OWV0IoHMjsqCKy_S0nPZXFpTe1rXBRHKCfygm6xqYyyGuavDpwweAGz_7lxRZItraBCybaBDpS3LzHXzBtKH4jhdE612zyzLcFcDNJhL9RlglxGoq3W6Mv1N6eyvQSlaj76h9VlxDVLVkOfDtq4f7I0n_5E0aN4aCpo2MCriH5EGBMZnJDeBwS1Fn-MwbA49rlCc9"/>
+</div>
+<div class="p-stack-md">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary text-lg">Lavender Mist</h3>
+<span class="text-primary font-bold">780k</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm line-clamp-2">Sắc tím oải hương nhẹ nhàng kết hợp với bột nhũ mịn cao cấp.</p>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="group bg-surface rounded-[20px] overflow-hidden shadow-[0_10px_40px_0_rgba(121,84,101,0.05)] hover:-translate-y-2 transition-all duration-300">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Sophisticated deep red nail art with subtle matte and gloss contrasts, detailed with intricate silver filigree. The aesthetic is editorial and high-fashion, with soft ambient shadows and a refined color palette of deep burgundy and sterling silver." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHRO04XZ63enhTuna3IZOZRJ6W0hsJRc-napQWKA4fKSXcQkvL44zVWVWMtd0tx2ha_ZSBob7uIqIhfErZUBF4Iln7K3gBQu51QbFJMZriZ4sCxZf8LlcXEFagrZp-dOMnd2kaFaX5dXizasb0o34ropMbydU1gPnuczGGYgxVV2hyVA_UsogYaX93FKowY9NEwRkq-VwefhklUsYHAh9_eUT_S9CkO3qQ1t7UwVwXVqxDtMKty0KuWb_9jjMasllGLU2DxIMwUOo1"/>
+</div>
+<div class="p-stack-md">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-secondary text-lg">Royal Velvet</h3>
+<span class="text-primary font-bold">920k</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm line-clamp-2">Sự kết hợp hoàn hảo giữa nhung đỏ cổ điển và đá pha lê tinh xảo.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low w-full mt-section-gap-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start gap-stack-lg px-margin-mobile md:px-gutter max-w-container-max mx-auto py-section-gap-mobile">
+<div class="max-w-xs">
+<span class="font-headline-lg text-headline-lg text-primary font-semibold block mb-stack-md">L'Éclat Nail Spa</span>
+<p class="text-on-surface-variant font-body-md text-body-md">Kiến tạo vẻ đẹp đích thực qua từng chi tiết nhỏ nhất. Nơi sự tận tâm gặp gỡ nghệ thuật làm đẹp.</p>
+<div class="flex gap-stack-md mt-stack-lg text-primary">
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" data-icon="photo_camera">photo_camera</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" data-icon="mail">mail</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-stack-lg">
+<div>
+<h4 class="font-bold text-on-surface mb-stack-md">Khám phá</h4>
+<ul class="space-y-stack-sm text-on-surface-variant font-body-md">
+<li class="hover:text-primary cursor-pointer transition-colors">Về chúng tôi</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Quy trình</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Bảng giá</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Đào tạo</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-stack-md">Hỗ trợ</h4>
+<ul class="space-y-stack-sm text-on-surface-variant font-body-md">
+<li class="hover:text-primary cursor-pointer transition-colors">Chính sách bảo mật</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Điều khoản</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Câu hỏi thường gặp</li>
+</ul>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface mb-stack-md">Liên hệ</h4>
+<div class="space-y-stack-sm text-on-surface-variant font-body-md">
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> 123 Đường Sắc Đẹp, Quận 1, TP. HCM</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="call">call</span> 090 123 4567</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm" data-icon="mail">mail</span> hello@leclatnail.vn</p>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-8 text-center text-on-surface-variant/60 font-label-sm text-label-sm">
+            © 2024 L'Éclat Nail Spa. Meticulously Crafted.
+        </div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface shadow-[0_-4px_20px_0_rgba(121,84,101,0.06)] flex justify-around items-center py-2 px-4 h-16">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-[10px]">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="content_cut">content_cut</span>
+<span class="font-label-sm text-[10px]">Dịch vụ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm text-[10px]">Đặt lịch</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+<span class="font-label-sm text-[10px]">Liên hệ</span>
+</a>
+</nav>
+</body></html>

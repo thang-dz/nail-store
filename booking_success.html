@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2e2",
+                    "background": "#fbf9f8",
+                    "primary": "#795465",
+                    "inverse-surface": "#303030",
+                    "on-primary-container": "#765162",
+                    "on-secondary-container": "#745c00",
+                    "inverse-on-surface": "#f2f0f0",
+                    "secondary-fixed": "#ffe088",
+                    "on-tertiary-fixed": "#0e2007",
+                    "inverse-primary": "#e9bacd",
+                    "on-tertiary-container": "#4d6142",
+                    "secondary-container": "#fed65b",
+                    "primary-fixed-dim": "#e9bacd",
+                    "on-surface-variant": "#4f4448",
+                    "surface-container": "#efeded",
+                    "primary-fixed": "#ffd8e7",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#394c2f",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dbd9d9",
+                    "tertiary-fixed": "#d2eac2",
+                    "outline-variant": "#d2c3c7",
+                    "surface-container-high": "#eae8e7",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#c5dcb5",
+                    "surface-container-low": "#f5f3f3",
+                    "on-surface": "#1b1c1c",
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary": "#ffffff",
+                    "outline": "#817478",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#795465",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-container": "#f8c8dc",
+                    "surface": "#fbf9f8",
+                    "tertiary-fixed-dim": "#b7cda7",
+                    "surface-container-highest": "#e4e2e2",
+                    "on-primary-fixed": "#2e1221",
+                    "secondary": "#735c00",
+                    "on-secondary-fixed-variant": "#574500",
+                    "surface-bright": "#fbf9f8",
+                    "on-primary-fixed-variant": "#5f3c4d",
+                    "on-background": "#1b1c1c",
+                    "tertiary": "#506445",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "stack-lg": "32px",
+                    "section-gap-mobile": "64px",
+                    "section-gap-desktop": "120px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-xl-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["28px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .success-check-gradient {
+            background: linear-gradient(135deg, #795465 0%, #e9bacd 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (Supressed for Success State) -->
+<header class="bg-surface/80 backdrop-blur-md fixed top-0 w-full z-50 shadow-[0_10px_40px_0_rgba(121,84,101,0.05)] h-20 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-primary text-[32px]">spa</span>
+<span class="font-headline-md text-headline-md font-semibold tracking-tight text-primary">L'Éclat Nail Spa</span>
+</div>
+<div class="hidden md:flex gap-stack-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Trang chủ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Dịch vụ</a>
+<a class="text-primary font-bold transition-colors font-label-sm text-label-sm" href="#">Đặt lịch ngay</a>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-section-gap-desktop px-margin-mobile">
+<div class="max-w-[800px] mx-auto">
+<!-- Success Hero -->
+<div class="text-center mb-section-gap-mobile">
+<div class="relative inline-block mb-stack-lg">
+<div class="absolute inset-0 bg-primary-container blur-3xl opacity-30 rounded-full"></div>
+<div class="relative w-24 h-24 md:w-32 md:h-32 success-check-gradient rounded-full flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined text-white text-5xl md:text-6xl" style="font-variation-settings: 'wght' 600;">check_circle</span>
+</div>
+</div>
+<h1 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-stack-md">Đặt lịch thành công</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[600px] mx-auto">
+                    Cảm ơn quý khách đã tin tưởng lựa chọn L'Éclat Nail Spa. Chúng tôi đã nhận được thông tin và rất mong chờ được đón tiếp quý khách.
+                </p>
+</div>
+<!-- Confirmation Bento Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Ticket-style Receipt -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-[20px] p-stack-lg shadow-[0_30px_60px_rgba(121,84,101,0.06)] border border-outline-variant/30 flex flex-col relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-5">
+<span class="material-symbols-outlined text-[120px]">content_cut</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-stack-lg">Chi tiết dịch vụ</h2>
+<div class="space-y-stack-md flex-grow">
+<div class="flex justify-between items-center py-stack-sm border-b border-dotted border-outline-variant">
+<span class="text-on-surface-variant font-label-sm text-label-sm">DỊCH VỤ</span>
+<span class="text-on-surface font-semibold">Signature Gel Manicure &amp; Nail Art</span>
+</div>
+<div class="flex justify-between items-center py-stack-sm border-b border-dotted border-outline-variant">
+<span class="text-on-surface-variant font-label-sm text-label-sm">NGÀY</span>
+<span class="text-on-surface font-semibold">Thứ Sáu, 24 Tháng 5, 2024</span>
+</div>
+<div class="flex justify-between items-center py-stack-sm border-b border-dotted border-outline-variant">
+<span class="text-on-surface-variant font-label-sm text-label-sm">GIỜ</span>
+<span class="text-on-surface font-semibold">14:30 PM</span>
+</div>
+<div class="flex justify-between items-center py-stack-sm border-b border-dotted border-outline-variant">
+<span class="text-on-surface-variant font-label-sm text-label-sm">NHÂN VIÊN</span>
+<span class="text-on-surface font-semibold">Chuyên viên Minh Anh</span>
+</div>
+</div>
+<div class="mt-stack-lg p-stack-md bg-surface-container rounded-xl">
+<div class="flex items-start gap-stack-sm">
+<span class="material-symbols-outlined text-primary shrink-0">info</span>
+<p class="text-label-sm font-label-sm text-on-surface-variant italic">
+                                Quý khách vui lòng đến trước 10 phút để được tư vấn và chuẩn bị tốt nhất.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Location & Map Sidebar -->
+<div class="md:col-span-5 flex flex-col gap-gutter">
+<div class="bg-surface-container-lowest rounded-[20px] p-stack-lg shadow-[0_20px_40px_rgba(121,84,101,0.04)] border border-outline-variant/30">
+<div class="flex items-center gap-stack-sm mb-stack-md text-primary">
+<span class="material-symbols-outlined">location_on</span>
+<h3 class="font-headline-md text-headline-md leading-none">Địa chỉ</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-stack-lg">
+                            123 Đường Lê Lợi, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh
+                        </p>
+<div class="w-full aspect-video rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-500 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist stylized map showing the premium urban location of a luxury nail spa in the heart of Ho Chi Minh City. The map features elegant pastel tones and subtle markers, reflecting the sophisticated minimalist-luxury aesthetic of the brand with high-end fashion editorial vibes." data-location="Ho Chi Minh City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA512gExPx0kcmEyaq2XkTK9_3QAYtPn0Y12KEbY5xrfNRZeYYgDYUITfvhXwZJsLy1tWi1Mks6zGDSE3k_ujYoC9No1KWUTzfe6sdscBet6reSWAisWHT68vubrc64SRRkg0BysM8SYCDlgYzXhHkLq1NxUwjt1MCKfmbK7eeVh9XJxs51WxpHfVSt-lEnI5PB66TdJ8yEns-bdJaC6GMjXp5BFvITDVJDwzEIQPBqEgylXTlcDmN64j9Ya3X2EXP_BR65WDAbI-n5"/>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-stack-md">
+<button class="w-full bg-primary text-white font-label-sm text-label-sm py-4 rounded-xl shadow-[0_10px_30px_rgba(121,84,101,0.2)] hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-stack-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">directions</span>
+                            Chỉ đường qua Google Maps
+                        </button>
+<button class="w-full border border-secondary text-secondary font-label-sm text-label-sm py-4 rounded-xl hover:bg-secondary/5 transition-all duration-300 flex items-center justify-center gap-stack-sm">
+<span class="material-symbols-outlined">home</span>
+                            Về trang chủ
+                        </button>
+</div>
+</div>
+</div>
+<!-- Newsletter or Next Steps -->
+<div class="mt-section-gap-mobile grid md:grid-cols-2 gap-gutter items-center p-stack-lg bg-primary-container/20 rounded-[32px] border border-primary-container">
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-stack-sm">Dành riêng cho bạn</h4>
+<p class="font-body-md text-body-md text-on-primary-fixed-variant">Tham gia danh sách ưu tiên của L'Éclat để nhận thông báo về các bộ sưu tập Nail Art mới nhất và ưu đãi đặc quyền.</p>
+</div>
+<div class="flex gap-stack-sm">
+<input class="flex-grow bg-surface border-none rounded-xl px-stack-md py-3 focus:ring-2 focus:ring-primary/20 text-body-md font-body-md" placeholder="Email của bạn..." type="email"/>
+<button class="bg-primary text-white px-stack-lg rounded-xl font-label-sm text-label-sm hover:opacity-90 transition-opacity">Gửi</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest w-full mt-section-gap-desktop py-section-gap-mobile">
+<div class="flex flex-col md:flex-row justify-between items-start gap-stack-lg px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-stack-md">
+<span class="font-headline-lg text-headline-lg text-primary">L'Éclat Nail Spa</span>
+<p class="max-w-[300px] text-on-surface-variant font-body-md text-body-md italic">Sự kết hợp hoàn hảo giữa nghệ thuật chăm sóc móng và trải nghiệm thư giãn đẳng cấp.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-stack-lg md:gap-gutter">
+<div class="flex flex-col gap-stack-sm">
+<span class="text-primary font-semibold text-label-sm">Khám phá</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Về chúng tôi</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Quy trình</a>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<span class="text-primary font-semibold text-label-sm">Dịch vụ</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Bảng giá</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Nail Art</a>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<span class="text-primary font-semibold text-label-sm">Pháp lý</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Chính sách bảo mật</a>
+</div>
+</div>
+</div>
+<div class="mt-section-gap-mobile pt-stack-lg border-t border-outline-variant/30 text-center px-margin-mobile">
+<p class="text-on-surface-variant font-label-sm text-label-sm opacity-60">© 2024 L'Éclat Nail Spa. Meticulously Crafted.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface shadow-[0_-4px_20px_0_rgba(121,84,101,0.06)] flex justify-around items-center py-2 px-4 h-16">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-[10px]">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">content_cut</span>
+<span class="font-label-sm text-[10px]">Dịch vụ</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-1 transition-all duration-200 active:scale-95 font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="font-label-sm text-[10px]">Đặt lịch</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 transition-all duration-200 active:scale-95" href="#">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="font-label-sm text-[10px]">Liên hệ</span>
+</a>
+</nav>
+</body></html>
